@@ -1,20 +1,47 @@
-# Uniswap Info (V1 + V2)
+# ETCswap V2 Info
 
-[![Lint](https://github.com/Uniswap/uniswap-info/workflows/Lint/badge.svg)](https://github.com/Uniswap/uniswap-info/actions?query=workflow%3ALint)
-[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
+Analytics dashboard for [ETCswap V2](https://etcswap.org) on Ethereum Classic.
 
-Analytics site for the [Uniswap Protocol](https://uniswap.org).
+## To Start Development
 
-Includes support for Uniswap V1 and V2. For Uniswap V3 info see https://github.com/Uniswap/v3-info
-
-### To Start Development
-
-###### Installing dependencies
+### Installing dependencies
 ```bash
 yarn
 ```
 
-###### Running locally
+### Running locally
 ```bash
 yarn start
 ```
+
+### Building for production
+```bash
+yarn build
+```
+
+## Configuration
+
+Before running, configure the following environment variables in `.env`:
+
+```
+REACT_APP_SUBGRAPH_URL=<your-etcswap-v2-subgraph-url>
+REACT_APP_FACTORY_ADDRESS=<deployed-factory-address>
+REACT_APP_GRAPH_HEALTH_URL=<your-graph-node-health-endpoint>
+REACT_APP_BLOCK_SUBGRAPH_URL=<etc-blocks-subgraph-url>
+```
+
+## Post-Deployment TODO
+
+After deploying ETCswap V2 contracts and subgraph:
+
+1. Update `src/constants/index.js` with actual factory address
+2. Update `src/apollo/client.js` with actual subgraph URLs
+3. Configure token lists and blacklists as needed
+
+## Links
+
+- ETCswap V2 App: https://v2.etcswap.org
+- ETCswap V3 Info: https://v3-info.etcswap.org
+- Documentation: https://docs.etcswap.org
+
+Note: ETCswap does not include V1 due to critical security vulnerabilities in that version.

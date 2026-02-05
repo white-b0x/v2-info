@@ -1,7 +1,8 @@
 {
-  "name": "@uniswap/info",
+  "name": "@etcswap/v2-info",
   "private": true,
-  "homepage": "https://info.uniswap.org",
+  "description": "ETCswap V2 Analytics Dashboard for Ethereum Classic",
+  "homepage": "https://v2-info.etcswap.org",
   "devDependencies": {
     "@popperjs/core": "^2.4.2",
     "@reach/portal": "^0.10.3",
