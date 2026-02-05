@@ -1,6 +1,5 @@
-// TODO: Update with deployed ETCswapV2Factory address
-// See: config in v2-subgraph/config/etc/config.json
-export const FACTORY_ADDRESS = process.env.REACT_APP_FACTORY_ADDRESS || 'TODO_DEPLOY_FACTORY'
+// ETCswapV2 Factory address on ETC mainnet
+export const FACTORY_ADDRESS = process.env.REACT_APP_FACTORY_ADDRESS || '0x0307cd3D7DA98A29e6Ed0D2137be386Ec1e4Bc9C'
 
 export const BUNDLE_ID = '1'
 
